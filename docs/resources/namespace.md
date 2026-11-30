@@ -3,12 +3,12 @@
 page_title: "warden_namespace Resource - warden"
 subcategory: ""
 description: |-
-  플랫폼 설정 binding이 관리하는 테넌트 namespace입니다. 첫 owner를 부여하지 않습니다. destroy는 state에서만 제거하며, 정지는 사람이 수행하는 킬스위치입니다.
+  플랫폼 설정 binding이 관리하는 테넌트 namespace입니다. 개별 소유자 멤버십은 자동으로 만들지 않습니다. destroy는 state에서만 제거하며, 정지는 사람이 수행하는 킬스위치입니다.
 ---
 
 # warden_namespace (Resource)
 
-플랫폼 설정 binding이 관리하는 테넌트 namespace입니다. 첫 owner를 부여하지 않습니다. destroy는 state에서만 제거하며, 정지는 사람이 수행하는 킬스위치입니다.
+플랫폼 설정 binding이 관리하는 테넌트 namespace입니다. 개별 소유자 멤버십은 자동으로 만들지 않습니다. destroy는 state에서만 제거하며, 정지는 사람이 수행하는 킬스위치입니다.
 
 ## Example Usage
 
@@ -33,6 +33,7 @@ resource "warden_namespace" "example" {
 ### Optional
 
 - `cost_center` (String) 선택 cost center입니다.
+- `entra_group_role` (String) 연결된 Entra 그룹에 부여하는 역할입니다. member 또는 owner를 지정합니다. 생략한 새 네임스페이스의 기본값은 member입니다. 이 필드를 쓰려면 먼저 그룹 역할을 지원하는 Warden Control을 배포해야 합니다.
 - `environment_class` (String) 환경 분류입니다. production, non-production, unclassified 중 하나입니다.
 - `project` (String) 선택 project 이름입니다.
 
