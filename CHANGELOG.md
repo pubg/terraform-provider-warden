@@ -1,2 +1,2 @@
 ## Changelog   
-* b7191e0bf8164cc6128933c23d14df359167f4c0 feat(provider): manage namespace Entra group roles (!4)
+* 329e86f16e69cccfebe9904fad7d075174dafc64 feat(provider): adopt Warden resource APIs with Devkit (!5)

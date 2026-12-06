@@ -3,12 +3,12 @@
 page_title: "warden_agent Resource - warden"
 subcategory: ""
 description: |-
-  테넌트 Agent를 만듭니다. Control에 수정 route가 없어 속성을 바꾸면 교체합니다. destroy는 state에서만 제거하고, Agent 보관은 사람이 수행합니다.
+  테넌트 Agent를 만듭니다. 속성을 바꾸면 교체합니다. destroy는 state에서만 제거하고, Agent 보관은 사람이 수행합니다.
 ---
 
 # warden_agent (Resource)
 
-테넌트 Agent를 만듭니다. Control에 수정 route가 없어 속성을 바꾸면 교체합니다. destroy는 state에서만 제거하고, Agent 보관은 사람이 수행합니다.
+테넌트 Agent를 만듭니다. 속성을 바꾸면 교체합니다. destroy는 state에서만 제거하고, Agent 보관은 사람이 수행합니다.
 
 ## Example Usage
 
