@@ -14,9 +14,8 @@ description: |-
 
 ```terraform
 resource "warden_namespace" "example" {
-  project           = "devops"
-  slug              = "devops-sandbox"
-  name              = "DevOps Sandbox"
+  slug              = "devops"
+  name              = "DevOps"
   entra_group_id    = "6f1c2b4e-0000-4000-8000-000000000002"
   environment_class = "non-production"
 }
@@ -29,14 +28,14 @@ resource "warden_namespace" "example" {
 
 - `entra_group_id` (String) Entra 멤버십 그룹입니다. 기존 그룹 변경은 사람이 수행합니다.
 - `name` (String) 표시 이름입니다.
-- `slug` (String) 생성 후 바꿀 수 없는 이름입니다. 새 이름은 `<project>-<purpose>` 형식으로 지정하며 `purpose`는 DNS 레이블이어야 합니다. 기존 네임스페이스를 가져올 때는 원래 이름을 유지합니다.
+- `slug` (String) 바꿀 수 없는 테넌트 slug입니다.
 
 ### Optional
 
 - `cost_center` (String) 선택 cost center입니다.
 - `entra_group_role` (String) 연결된 Entra 그룹에 부여하는 역할입니다. member 또는 owner를 지정합니다. 생략한 새 네임스페이스의 기본값은 member입니다. 이 필드를 쓰려면 먼저 그룹 역할을 지원하는 Warden Control을 배포해야 합니다.
 - `environment_class` (String) 환경 분류입니다. production, non-production, unclassified 중 하나입니다.
-- `project` (String) 생성할 때는 Console에서 Warden을 사용하도록 설정하고 Warden에 활성 상태로 등록한 PGS 프로젝트 ID가 필요합니다. 프로젝트가 없는 기존 네임스페이스를 가져올 때는 생략할 수 있습니다.
+- `project` (String) 선택 project 이름입니다.
 
 ### Read-Only
 
